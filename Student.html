@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nat'l Importance College - Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    Indian Institute of Information Technology (IIIT) - Student Management System
+  </header>
+
+  <div class="wrapper">
+    <nav class="sidebar" aria-label="Main Navigation">
+      <a href="#dashboard" class="active">Dashboard</a>
+      <a href="#students">Student List</a>
+      <a href="#add-student">Add Student</a>
+      <a href="#departments">Departments</a>
+      <a href="#contact">Contact Admin</a>
+    </nav>
+
+    <main>
+      <section id="dashboard" style="margin-bottom: 3rem;">
+        <h2>Welcome to the Student Management System</h2>
+        <p style="font-size: 1.1rem; max-width: 700px;">
+          This portal allows you to manage student records efficiently, with real-time updates on admissions,
+          departments, and student profiles of our prestigious Indian Institute of National Importance.
+        </p>
+
+        <article style="margin-top:2rem; background-color:#e6f0ff; padding: 1rem; border-radius: 8px; max-width: 700px;">
+          <h3>System Highlights:</h3>
+          <ul>
+            <li>View and manage comprehensive student profiles</li>
+            <li>Organize students by department and year</li>
+            <li>Add new students with detailed information</li>
+            <li>Send notifications and contact administration</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="students" style="margin-bottom: 3rem;">
+        <h2>Student List</h2>
+        <table aria-label="Student Records">
+          <thead>
+            <tr>
+              <th>Reg. No.</th>
+              <th>Name</th>
+              <th>Department</th>
+              <th>Year</th>
+              <th>Email</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2024KUCP1001</td>
+              <td>Akshat Sharma</td>
+              <td>Computer Science</td>
+              <td>3rd</td>
+              <td>akshat.sharma@email.com</td>
+              <td>
+                <button class="btn btn-edit" aria-label="Edit Akshat Sharma's record">Edit</button>
+                <button class="btn btn-delete" aria-label="Delete Akshat Sharma's record">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>2024KUCP1002</td>
+              <td>Priya Singh</td>
+              <td>Electrical Engineering</td>
+              <td>2nd</td>
+              <td>priya.singh@email.com</td>
+              <td>
+                <button class="btn btn-edit" aria-label="Edit Priya Singh's record">Edit</button>
+                <button class="btn btn-delete" aria-label="Delete Priya Singh's record">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>2024KUCP1003</td>
+              <td>Rahul Mehta</td>
+              <td>Mechanical Engineering</td>
+              <td>4th</td>
+              <td>rahul.mehta@email.com</td>
+              <td>
+                <button class="btn btn-edit" aria-label="Edit Rahul Mehta's record">Edit</button>
+                <button class="btn btn-delete" aria-label="Delete Rahul Mehta's record">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>2024KUCP1004</td>
+              <td>Meera Patel</td>
+              <td>Civil Engineering</td>
+              <td>1st</td>
+              <td>meera.patel@email.com</td>
+              <td>
+                <button class="btn btn-edit" aria-label="Edit Meera Patel's record">Edit</button>
+                <button class="btn btn-delete" aria-label="Delete Meera Patel's record">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="add-student" style="margin-bottom: 3rem;">
+        <h2>Add New Student</h2>
+        <form aria-label="Add new student form" novalidate>
+          <div class="form-group">
+            <label for="regno">Registration Number</label>
+            <input id="regno" type="text" name="regno" placeholder="e.g., 2024KUCP1000" required 
+              aria-required="true" maxlength="15" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input id="fullname" type="text" name="fullname" placeholder="e.g., Anil Kumar" required 
+              aria-required="true" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="department">Department</label>
+            <select id="department" name="department" required aria-required="true">
+              <option value="" disabled selected>Select department</option>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Electrical Engineering">Electrical Engineering</option>
+              <option value="Mechanical Engineering">Mechanical Engineering</option>
+              <option value="Civil Engineering">Civil Engineering</option>
+              <option value="Chemical Engineering">Chemical Engineering</option>
+              <option value="Biotechnology">Biotechnology</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="year">Year of Study</label>
+            <select id="year" name="year" required aria-required="true">
+              <option value="" disabled selected>Select year</option>
+              <option value="1st">1st</option>
+              <option value="2nd">2nd</option>
+              <option value="3rd">3rd</option>
+              <option value="4th">4th</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input id="email" type="email" name="email" placeholder="e.g., student@domain.com" required 
+              aria-required="true" autocomplete="off" />
+          </div>
+          <button type="submit" aria-label="Submit new student data">Add Student</button>
+        </form>
+      </section>
+
+      <section id="departments" style="margin-bottom: 3rem;">
+        <h2>Departments</h2>
+        <p>
+          The Indian Institute of National Importance offers multiple engineering departments with specialized curricula and state-of-the-art facilities:
+        </p>
+        <ul>
+          <li><strong>Computer Science:</strong> Specializing in cutting-edge technologies and AI.</li>
+          <li><strong>Electrical Engineering:</strong> Focused on power systems and smart grids.</li>
+          <li><strong>Mechanical Engineering:</strong> Advanced manufacturing and robotics.</li>
+          <li><strong>Civil Engineering:</strong> Infrastructure and sustainable development.</li>
+          <li><strong>Chemical Engineering:</strong> Process engineering and material science.</li>
+          <li><strong>Biotechnology:</strong> Genetic engineering and bioinformatics.</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Administration</h2>
+        <p>
+          For inquiries or assistance, please contact the Student Affairs Office at 
+          <a href="mailto:studentaffairs@iini.edu.in" style="color:#004080; font-weight: 600;">studentaffairs@iini.edu.in</a>
+          or call +91-11-12345678.
+        </p>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
